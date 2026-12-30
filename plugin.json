@@ -1,0 +1,21 @@
+{
+  "name": "Snipz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Snpz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "SNIPZ",
+  "knobs": [ {"parameter": 8, "label": "Capture"}, {"parameter": 10, "label": "Speed"}, {"parameter": 6, "label": "Mix"} ],
+  "shiftKnobs": [ {"parameter": 1, "label": "Start"}, {"parameter": 2, "label": "End"}, {"parameter": 14, "label": "Grain"} ],
+  "file32": "VST/snipz-arm32.so",
+  "file64": "VST/snipz-arm64.so",
+  "description": "Three short tape tracks cut three ways",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf",
+  "license": "MIT"
+}

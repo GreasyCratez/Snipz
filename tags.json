@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "snipz",
+  "kind": "effect",
+  "style": "granular",
+  "family": "Delay",
+  "tags": ["looper", "tape", "granular", "ambient", "pedal-style", "circuit-bent"],
+  "clap": ["audio-effect", "delay", "stereo"],
+  "vst3": "Fx|Delay"
+}
